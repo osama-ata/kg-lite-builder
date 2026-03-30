@@ -1,6 +1,8 @@
-# kg-lite
+# kg-lite-builder
 
-A lightweight knowledge graph extractor backed by FastAPI + Neo4j.
+A lightweight knowledge graph extractor backed by FastAPI + Neo4j, now maintained in <https://github.com/osama-ata/kg-lite-builder.git>.
+
+Repository: <https://github.com/osama-ata/kg-lite-builder.git>
 
 ## Requirements
 
@@ -11,9 +13,7 @@ A lightweight knowledge graph extractor backed by FastAPI + Neo4j.
 ## Install
 
 ```powershell
-python -m pip install -r requirements.txt
-# or
-python -m pip install chardet datasets fastapi fastapi-health graphdatascience langchain langchain-classic langchain-community langchain-core langchain-experimental langchain-huggingface langchain-neo4j langchain-ollama nltk python-dotenv python-multipart ragas secweb sse-starlette starlette-session transformers uvicorn
+uv sync
 ```
 
 ## Environment
@@ -21,12 +21,16 @@ python -m pip install chardet datasets fastapi fastapi-health graphdatascience l
 Set your `.env` values (example):
 
 ```dotenv
-NEO4J_URI="localhost"
+PORT=8001
+NEO4J_URI="neo4j://localhost:7687"
 NEO4J_USERNAME="neo4j"
 NEO4J_PASSWORD="password123"
 NEO4J_DATABASE="neo4j"
 AUTHENTICATION_REQUIRED="false"
+
 ```
+
+> **Security Warning:** This repository is intended for local development and testing. Do not use this `.env` style or store plaintext credentials in production. In production, use a secure secret manager or vault and avoid checking secret files into version control.
 
 ## Run backend
 
@@ -73,7 +77,7 @@ curl -i -X POST "http://127.0.0.1:8001/extract" \
 ## Streamlit UI
 
 ```powershell
-streamlit run streamlit_app.py
+uv run streamlit run streamlit_app.py
 ```
 
 Open `http://localhost:8501` and upload a file; the app saves to `merged_files/` and calls `/extract`.

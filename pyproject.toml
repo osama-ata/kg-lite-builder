@@ -1,9 +1,11 @@
 [project]
-name = "kg-lite"
+name = "kg-lite-builder"
 version = "0.1.0"
-description = "Add your description here"
+description = "Lightweight knowledge graph extractor with Neo4j and Ollama support"
 readme = "README.md"
 requires-python = ">=3.12"
+repository = "https://github.com/osama-ata/kg-lite-builder.git"
+urls = {"Homepage" = "https://github.com/osama-ata/kg-lite-builder", "Repository" = "https://github.com/osama-ata/kg-lite-builder.git"}
 dependencies = [
     "chardet>=7.4.0.post2",
     "datasets>=4.8.4",

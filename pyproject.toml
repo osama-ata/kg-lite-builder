@@ -1,0 +1,32 @@
+[project]
+name = "kg-lite"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chardet>=7.4.0.post2",
+    "datasets>=4.8.4",
+    "fastapi>=0.135.2",
+    "fastapi-health>=0.4.0",
+    "graphdatascience>=1.20",
+    "langchain>=1.2.13",
+    "langchain-classic>=1.0.3",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.23",
+    "langchain-experimental>=0.4.1",
+    "langchain-huggingface>=1.2.1",
+    "langchain-neo4j>=0.7.0",
+    "langchain-ollama>=1.0.1",
+    "nltk>=3.9.4",
+    "python-dotenv>=1.2.2",
+    "python-multipart>=0.0.22",
+    "ragas>=0.4.3",
+    "secweb>=1.30.10",
+    "sse-starlette>=3.3.4",
+    "starlette-session>=0.4.3",
+    "transformers>=5.4.0",
+    "unstructured[md]>=0.22.6",
+    "unstructured-inference>=1.2.0",
+    "uvicorn>=0.42.0",
+]

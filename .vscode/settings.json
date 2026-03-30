@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^uv run python src\\\\main\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
